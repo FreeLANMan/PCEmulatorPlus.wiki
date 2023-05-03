@@ -12,11 +12,14 @@ How to use:
 *     Audio Player (play .mp3, .wav, etc. from SD);
 *     Wi-fi Safe (test security of wifi);
 
-**Audio Mode:**
+[**Audio Mode:**](https://github.com/FreeLANMan/PCEmulatorPlus/wiki/Audio-Mode)
 
-1.     Web Radios
-1.     Chat Server
-1.     Audio Maker
-1.     Timer
+[1. Web Radios](https://github.com/FreeLANMan/PCEmulatorPlus/wiki/Web-Radios)
+
+2. Chat Server
+
+3. Audio Maker
+
+4. Timer
 
 
