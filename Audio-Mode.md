@@ -24,8 +24,8 @@ After the file plays, the system will randomly search for another file to play i
 4) To stop the sound, restart or turn off the system.
 Tip: Try to build a collection of approximately 1000 files per microSD card. A collection with thousands of files tends to make the search more time-consuming.
 Some sites to download audio files for free:
-[Wikipedia:Spoken articles](https://en.wikipedia.org/wiki/Wikipedia:Spoken_articles)
-[Domínio Público](http://www.dominiopublico.gov.br/pesquisa/PesquisaObraForm.do)
-[LibriVox](https://librivox.org/)
-[X2Mate (for Youtube to MP3)](https://x2mate.com/pt12/youtube-mp3)
-[Domínio Público Audiolivros](https://www.youtube.com/@DominioPublicoAudiolivros)
+- [Wikipedia:Spoken articles](https://en.wikipedia.org/wiki/Wikipedia:Spoken_articles)
+- [Domínio Público](http://www.dominiopublico.gov.br/pesquisa/PesquisaObraForm.do)
+- [LibriVox](https://librivox.org/)
+- [X2Mate (for Youtube to MP3)](https://x2mate.com/pt12/youtube-mp3)
+- [Domínio Público Audiolivros](https://www.youtube.com/@DominioPublicoAudiolivros)
